@@ -1,0 +1,1 @@
+follow us on [[twitter]](https://x.com/medxmedia_net), [[instagram]](https://www.instagram.com/medxmedia_net), [[linkedin]](https://www.linkedin.com/company/medxstartup) and [[telegram]](https://t.me/medxmedia_net).
